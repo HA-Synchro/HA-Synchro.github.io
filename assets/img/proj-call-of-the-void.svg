@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Call Of The Void — a lone figure on a dark shoreline under a pale horizon">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0A0A0D"/>
+      <stop offset="0.55" stop-color="#1b1e2a"/>
+      <stop offset="0.72" stop-color="#3a3d4d"/>
+      <stop offset="1" stop-color="#101118"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#232634"/>
+      <stop offset="1" stop-color="#0A0A0D"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F2EDE4" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#F2EDE4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#sky)"/>
+  <ellipse cx="880" cy="380" rx="360" ry="150" fill="url(#halo)"/>
+  <circle cx="880" cy="372" r="54" fill="#E9E2D4" opacity="0.85"/>
+  <rect y="396" width="1280" height="324" fill="url(#sea)"/>
+  <path d="M760 430 H1000 M820 468 H960 M800 506 H940" stroke="#F2EDE4" stroke-opacity="0.18" stroke-width="3"/>
+  <path d="M0 396 L0 720 L1280 720 L1280 470 Q900 430 640 452 Q360 470 0 440 Z" fill="#07070a"/>
+  <path d="M0 560 Q340 520 640 560 T1280 590 L1280 720 L0 720 Z" fill="#0A0A0D"/>
+  <g transform="translate(420 470)" fill="#040406">
+    <circle cx="0" cy="-92" r="13"/>
+    <path d="M-20 -78 Q0 -86 20 -78 L26 -10 L-26 -10 Z"/>
+    <path d="M-26 -10 L-18 78 L-2 78 L0 -4 L2 78 L18 78 L26 -10 Z"/>
+  </g>
+  <circle cx="420" cy="386" r="52" fill="#F0A23B" opacity="0.10"/>
+  <rect x="392" y="404" width="56" height="3" fill="#F0A23B" opacity="0.35"/>
+</svg>
